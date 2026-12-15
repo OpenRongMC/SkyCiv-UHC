@@ -6,8 +6,9 @@ auto-observers:
 auto-cycle-players: true
 cycle-seconds: 12
 
-sidebar-qq: "1084295885"
-sidebar-address: "frp-web.com:24592"
+# 留空则不在右侧看板显示
+sidebar-qq: ""
+sidebar-address: ""
 
 world: world
 update-ticks: 40

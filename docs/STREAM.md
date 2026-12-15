@@ -15,8 +15,9 @@ auto-observers:
   - cam
 auto-cycle-players: true
 cycle-seconds: 12
-sidebar-qq: "1084295885"
-sidebar-address: "frp-web.com:24592"
+# 留空则不在右侧看板显示
+sidebar-qq: "YOUR_QQ_GROUP"
+sidebar-address: "play.example.com:25565"
 ```
 
 | 指令 | 说明 |

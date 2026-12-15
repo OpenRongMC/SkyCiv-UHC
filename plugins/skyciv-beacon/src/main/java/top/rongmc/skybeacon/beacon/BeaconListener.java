@@ -3,16 +3,24 @@ package top.rongmc.skybeacon.beacon;
 import org.bukkit.GameMode;
 import org.bukkit.Material;
 import org.bukkit.block.Block;
+import org.bukkit.block.BlockFace;
 import org.bukkit.entity.Player;
 import org.bukkit.event.EventHandler;
 import org.bukkit.event.EventPriority;
 import org.bukkit.event.Listener;
 import org.bukkit.event.block.BlockBreakEvent;
+import org.bukkit.event.block.BlockExplodeEvent;
+import org.bukkit.event.block.BlockPistonExtendEvent;
+import org.bukkit.event.block.BlockPistonRetractEvent;
 import org.bukkit.event.block.BlockPlaceEvent;
+import org.bukkit.event.entity.EntityChangeBlockEvent;
+import org.bukkit.event.entity.EntityExplodeEvent;
 import org.bukkit.event.entity.PlayerDeathEvent;
 import org.bukkit.event.player.PlayerJoinEvent;
 import org.bukkit.event.player.PlayerRespawnEvent;
 import top.rongmc.skybeacon.SkyCivBeaconPlugin;
+
+import java.util.List;
 
 public final class BeaconListener implements Listener {
     private final SkyCivBeaconPlugin plugin;
@@ -43,8 +51,12 @@ public final class BeaconListener implements Listener {
     @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
     public void onPlace(BlockPlaceEvent event) {
         Block block = event.getBlockPlaced();
+        String worldName = block.getWorld().getName();
         for (TeamBeacon b : manager.all()) {
             if (!b.spawned() || b.destroyed()) {
+                continue;
+            }
+            if (!worldName.equals(b.worldName())) {
                 continue;
             }
             if (!manager.isPartOfBeacon(b, block.getX(), block.getY(), block.getZ())
@@ -53,12 +65,9 @@ public final class BeaconListener implements Listener {
             }
             String team = manager.teamOf(event.getPlayer());
             if (team == null || !team.equals(b.id())) {
-                if (manager.isPartOfBeacon(b, block.getX(), block.getY(), block.getZ())
-                        || wouldBePyramidCell(b, block.getX(), block.getY(), block.getZ())) {
-                    event.setCancelled(true);
-                    event.getPlayer().sendMessage("§c不能在敌方信标区域放置方块");
-                    return;
-                }
+                event.setCancelled(true);
+                event.getPlayer().sendMessage("§c不能在敌方信标区域放置方块");
+                return;
             } else {
                 if (!manager.isRepairMaterial(block.getType()) && block.getType() != Material.BEACON) {
                     event.setCancelled(true);
@@ -72,6 +81,65 @@ public final class BeaconListener implements Listener {
                 }
             }
         }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onEntityExplode(EntityExplodeEvent event) {
+        event.blockList().removeIf(b -> manager.findByBlock(b.getLocation()).isPresent());
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onBlockExplode(BlockExplodeEvent event) {
+        event.blockList().removeIf(b -> manager.findByBlock(b.getLocation()).isPresent());
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onPistonExtend(BlockPistonExtendEvent event) {
+        if (affectsAnyBeacon(event.getBlocks(), event.getDirection())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onPistonRetract(BlockPistonRetractEvent event) {
+        if (affectsAnyBeacon(event.getBlocks(), event.getDirection())) {
+            event.setCancelled(true);
+        }
+    }
+
+    @EventHandler(priority = EventPriority.HIGH, ignoreCancelled = true)
+    public void onEntityChangeBlock(EntityChangeBlockEvent event) {
+        if (manager.findByBlock(event.getBlock().getLocation()).isPresent()) {
+            event.setCancelled(true);
+        }
+    }
+
+    private boolean affectsAnyBeacon(List<Block> blocks, BlockFace direction) {
+        for (Block block : blocks) {
+            if (manager.findByBlock(block.getLocation()).isPresent()) {
+                return true;
+            }
+            if (isAnyBeaconZone(block.getRelative(direction))) {
+                return true;
+            }
+        }
+        return false;
+    }
+
+    private boolean isAnyBeaconZone(Block block) {
+        String worldName = block.getWorld().getName();
+        for (TeamBeacon b : manager.all()) {
+            if (!b.spawned() || b.destroyed()) {
+                continue;
+            }
+            if (!worldName.equals(b.worldName())) {
+                continue;
+            }
+            if (wouldBePyramidCell(b, block.getX(), block.getY(), block.getZ())) {
+                return true;
+            }
+        }
+        return false;
     }
 
     private boolean wouldBePyramidCell(TeamBeacon b, int x, int y, int z) {

@@ -59,8 +59,8 @@ public final class StreamOverlayService implements Listener {
     private int cycleIndex;
     private boolean cycleEnabled = true;
     private int cycleSeconds = 12;
-    private String sidebarQq = "1084295885";
-    private String sidebarAddress = "frp-web.com:24592";
+    private String sidebarQq = "";
+    private String sidebarAddress = "";
     /** Locked spectate target for all observers (shoulder-cam friendly). */
     private UUID lockedTargetId;
 
@@ -79,8 +79,8 @@ public final class StreamOverlayService implements Listener {
         }
         cycleEnabled = plugin.getConfig().getBoolean("auto-cycle-players", true);
         cycleSeconds = Math.max(5, plugin.getConfig().getInt("cycle-seconds", 12));
-        sidebarQq = plugin.getConfig().getString("sidebar-qq", "1084295885");
-        sidebarAddress = plugin.getConfig().getString("sidebar-address", "frp-web.com:24592");
+        sidebarQq = plugin.getConfig().getString("sidebar-qq", "");
+        sidebarAddress = plugin.getConfig().getString("sidebar-address", "");
         if (sidebarQq == null) {
             sidebarQq = "";
         }

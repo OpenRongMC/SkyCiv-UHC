@@ -1,0 +1,90 @@
+# D4 war (was D5)
+id: war
+name: "D4 信标战"
+
+blocks:
+  COBBLESTONE: 80
+  STONE_BRICKS: 50
+  DEEPSLATE_BRICKS: 40
+  BLACKSTONE: 40
+  END_STONE: 50
+  END_STONE_BRICKS: 30
+  OBSIDIAN: 35
+  CRYING_OBSIDIAN: 15
+  TNT: 22
+  LAVA: 18
+  WATER: 25
+  IRON_BLOCK: 18
+  GOLD_BLOCK: 12
+  DIAMOND_BLOCK: 4
+  NETHERITE_BLOCK: 1
+  TREE: 40
+  MAGMA_BLOCK: 15
+  GLOWSTONE: 20
+  SHROOMLIGHT: 12
+  ANCIENT_DEBRIS: 5
+  DIAMOND_ORE: 15
+  DEEPSLATE_DIAMOND_ORE: 10
+  MOSS_BLOCK: 20
+  SCULK: 12
+  COBWEB: 12
+  SPONGE: 8
+  SLIME_BLOCK: 10
+  HONEY_BLOCK: 10
+  LANTERN: 10
+  SOUL_LANTERN: 8
+  SEA_LANTERN: 8
+  DRIED_GHAST: 4
+
+expand-egg-mobs: true
+egg-mob-weight: 10
+
+mobs:
+  CREEPER: 40
+  SKELETON: 35
+  ZOMBIE: 28
+  PIGLIN_BRUTE: 20
+  VINDICATOR: 20
+  PILLAGER: 16
+  EVOKER: 12
+  RAVAGER: 10
+  WITHER_SKELETON: 14
+  BLAZE: 12
+  GHAST: 8
+  WARDEN: 5
+  WITHER: 4
+
+chest-weight: 45
+
+chests:
+  war_raid:
+    slots: 27
+    items:
+      - {material: GOLDEN_APPLE, min: 1, max: 3}
+      - {material: ENCHANTED_GOLDEN_APPLE, min: 1, max: 1}
+      - {material: ENDER_PEARL, min: 2, max: 6}
+      - {material: TNT, min: 2, max: 6}
+      - {material: DIAMOND_PICKAXE, min: 1, max: 1}
+  war_blocks:
+    slots: 27
+    items:
+      - {material: END_STONE, min: 8, max: 24}
+      - {material: OAK_PLANKS, min: 16, max: 32}
+      - {material: CHERRY_PLANKS, min: 8, max: 16}
+      - {material: OBSIDIAN, min: 2, max: 6}
+      - {material: WATER_BUCKET, min: 1, max: 1}
+      - {material: LAVA_BUCKET, min: 1, max: 1}
+  war_eggs:
+    slots: 27
+    items:
+      - {material: CHICKEN_SPAWN_EGG, min: 1, max: 1}
+      - {material: WOLF_SPAWN_EGG, min: 1, max: 1}
+      - {material: CAT_SPAWN_EGG, min: 1, max: 1}
+      - {material: FOX_SPAWN_EGG, min: 1, max: 1}
+  war_coral:
+    slots: 27
+    items:
+      - {material: TUBE_CORAL_FAN, min: 2, max: 6}
+      - {material: BRAIN_CORAL_FAN, min: 2, max: 6}
+      - {material: FIRE_CORAL_FAN, min: 2, max: 6}
+      - {material: HORN_CORAL_FAN, min: 2, max: 6}

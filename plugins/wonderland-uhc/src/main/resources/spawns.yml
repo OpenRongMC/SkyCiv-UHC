@@ -1,0 +1,3 @@
+# Location format: "world x y z yaw pitch"  (yaw/pitch can be omitted)
+# Leave blank until /setspawn is used. Fresh servers will use the normal world spawn meanwhile.
+Lobby: ""

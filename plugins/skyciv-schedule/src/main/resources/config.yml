@@ -1,0 +1,8 @@
+# Target game world name
+world: world
+
+# Seconds used when a phase omits border-seconds (0 = instant)
+default-border-seconds: 0
+
+# Y level for unteamed players (glass pad under feet)
+holding-y: 64

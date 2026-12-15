@@ -1,0 +1,16 @@
+name: SkyCivStream
+version: '${version}'
+main: top.rongmc.skystream.SkyCivStreamPlugin
+api-version: '1.21'
+authors: [rong]
+description: Livestream observer overlay for SkyCiv team status (no team join)
+softdepend: [SkyCivSchedule, SkyCivSpawner, SkyCivBeacon]
+commands:
+  skystream:
+    description: Toggle livestream observer overlay
+    usage: /skystream <on|off|cycle|status|reload>
+    permission: skyciv.stream
+permissions:
+  skyciv.stream:
+    description: Use livestream observer mode
+    default: op

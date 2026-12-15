@@ -1,0 +1,573 @@
+# GUI 文字格式說明:
+# - Title、Name、Lore 可使用 MiniMessage，例如 <green>文字</green>、<bold>粗體</bold>。
+# - 舊版 Bukkit 色碼不會被當作顏色解析，請改用 MiniMessage。
+# - {status}、{number} 這類大括號內容是 WonderlandUHC placeholder，請保留需要的名稱。
+
+Leave:
+  Type: REDSTONE
+  Name: "<red>回到上一頁</red>"
+  Lore:
+    - "<gray>點擊來回到上一頁。</gray>"
+
+Main:
+  Title: "<dark_green><bold>UHC設定</bold></dark_green>"
+  Rows: 6
+  Buttons:
+    Players:
+      Slot: 10
+      Type: PLAYER_HEAD
+      Name: "<green>玩家上限數量</green>"
+      Lore:
+        - "<gray>目前數量為: </gray><green>{number}</green>"
+        - " "
+        - "<yellow>點擊來設定玩家上限數量</yellow>"
+    Whitelist:
+      Slot: 19
+      Type: PAPER
+      Name: "<aqua>白名單</aqua>"
+      Lore:
+        - "<gray>切換白名單狀態。</gray>"
+        - " "
+        - "<gray>狀態: {status}</gray>"
+    Generate_Map:
+      Type: TALL_GRASS
+      Slot: 37
+      Name: "<gold><bold>生成預覽地圖</bold></gold>"
+      Lore:
+        - "<gray>生成給遊戲使用的地圖。</gray>"
+    Start:
+      Type: EMERALD
+      Slot: 37
+      Name: "<green><bold>開始遊戲</bold></green>"
+      Lore:
+        - "<gray>點擊開始傳送倒數。</gray>"
+    #---
+    Scenarios:
+      Slot: 12
+      Type: CHEST
+      Name: "<gold>特殊模式</gold>"
+      Lore:
+        - "<gray>設定遊戲的特殊模式。</gray>"
+    Team:
+      Slot: 13
+      Type: DIAMOND_SWORD
+      Name: "<gold>隊伍模式</gold>"
+      Lore:
+        - "<gray>隊伍大小、同隊傷害...等設定。</gray>"
+    Border:
+      Slot: 14
+      Type: BEDROCK
+      Name: "<gold>邊界設定</gold>"
+      Lore:
+        - "<gray>設定邊界大小、收縮模式和速度...等。</gray>"
+    Time:
+      Slot: 15
+      Type: CLOCK
+      Name: "<gold>時機點</gold>"
+      Lore:
+        - "<gray>無敵時間、最終回血時間...等。</gray>"
+    Custom_Inventory:
+      Slot: 21
+      Type: MINECART
+      Name: "<yellow>初始背包物品</yellow>"
+      Lore:
+        - "<gray>玩家於遊戲開始時所擁有的物資。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Custom_Drops:
+      Slot: 22
+      Type: ZOMBIE_HEAD
+      Name: "<yellow>死亡掉落物</yellow>"
+      Lore:
+        - "<gray>擊殺玩家時會額外掉落的物品。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Disable_Items:
+      Slot: 23
+      Type: BARRIER
+      Name: "<yellow>禁止使用的物品</yellow>"
+      Lore:
+        - "<gray>遊戲中無法使用/製作的物品。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Practice_Inventory:
+      Slot: 24
+      Type: IRON_HELMET
+      Name: "<yellow>練習模式背包物品</yellow>"
+      Lore:
+        - "<gray>玩家進入練習模式後，會給予的物品。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Apple_Rate:
+      Slot: 39
+      Type: APPLE
+      Name: "<green>蘋果掉落機率</green>"
+      Lore:
+        - "<gray>目前掉落機率: </gray><green>{count}%</green>"
+        - " "
+        - "<yellow>左鍵點擊 > 減少1%機率</yellow>"
+        - "<yellow>右鍵點擊 > 增加1%機率</yellow>"
+    Experience:
+      Slot: 40
+      Type: EXPERIENCE_BOTTLE
+      Name: "<green>初始經驗等級</green>"
+      Lore:
+        - "<gray>目前設定為: </gray><green>{count} 等</green>"
+        - " "
+        - "<yellow>左鍵點擊 > 減少1等</yellow>"
+        - "<yellow>右鍵點擊 > 增加1等</yellow>"
+    Nether:
+      Slot: 41
+      Type: NETHERRACK
+      Name: "<green>地獄</green>"
+      Lore:
+        - "<gray>是否開啟地獄?</gray>"
+        - " "
+        - "<gray>狀態: {status}</gray>"
+    Ender_Pearl_Damage:
+      Slot: 42
+      Type: ENDER_PEARL
+      Name: "<green>終界珍珠傷害</green>"
+      Lore:
+        - "<gray>是否開啟終界珍珠傷害?</gray>"
+        - " "
+        - "<gray>狀態: {status}</gray>"
+    Saves:
+      Slot: 28
+      Type: BOOK
+      Name: "<gold>模版</gold>"
+      Lore:
+        - "<gray>這裡可以將你設定好的模式</gray><aqua>另存新檔</aqua>"
+        - "<gray>日後若想設定類似的模式</gray>"
+        - "<gray>只要從這裡面</gray><yellow>匯入設定檔</yellow><gray>即可。</gray>"
+    Scoreboard:
+      Slot: 30
+      Type: OAK_SIGN
+      Name: "<light_purple>記分板</light_purple>"
+      Lore:
+        - "<gray>設定記分板更新延遲與血量顏色。</gray>"
+    Title:
+      Slot: 31
+      Type: NAME_TAG
+      Name: "<light_purple>遊戲標題</light_purple>"
+      Lore:
+        - "<gray>目前標題為: </gray><green>{title}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Broadcast:
+      Slot: 32
+      Type: BEACON
+      Name: "<light_purple>公告遊戲</light_purple>"
+      Lore:
+        - "<gray>發送公告到各式社群</gray>"
+        - "<gray>讓玩家得知遊戲相關資訊。</gray>"
+        - " "
+        - "<yellow>點擊來公告</yellow>"
+Teams:
+  Title: "<dark_green><bold>隊伍設定</bold></dark_green>"
+  Rows: 3
+  Buttons:
+    Size:
+      Type: DIAMOND_SWORD
+      Slot: 12
+      Name: "<green>隊伍大小</green>"
+      Lore:
+        - "<gray>目前大小為: </gray><green>{count}</green>"
+        - " "
+        - "<yellow>左鍵點擊 > 減少1人</yellow>"
+        - "<yellow>右鍵點擊 > 增加1人</yellow>"
+    Team_Fire:
+      Type: FIRE_CHARGE
+      Slot: 14
+      Name: "<red>同隊傷害</red>"
+      Lore:
+        - "<gray>是否要讓隊友可以互相傷害?</gray>"
+        - " "
+        - "<gray>狀態: </gray>{status}"
+    Team_Split_Mode:
+      Type: ARMOR_STAND
+      Slot: 13
+      Name: "<yellow>分隊模式</yellow>"
+      Lore:
+        - "<gray>目前模式: </gray><green>{type}</green>"
+        - " "
+        - "<yellow>左鍵點擊 </yellow><white>></white> <green>自選隊伍</green>"
+        - "<gray>玩家可自行創建、邀請他人加入隊伍。</gray>"
+        - " "
+        - "<aqua>右鍵點擊 </aqua><white>></white> <aqua>隨機分隊</aqua>"
+        - "<gray>將由系統隨機將玩家分配到不同隊伍中。</gray>"
+Border:
+  Title: "<dark_green><bold>邊界</bold></dark_green>"
+  Rows: 4
+  Buttons:
+    Size:
+      Type: SLIME_BALL
+      Slot: 12
+      Name: "<green>邊界大小</green>"
+      Lore:
+        - "<gray>目前大小: </gray><green>{number}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Nether_Size:
+      Type: FIRE_CHARGE
+      Slot: 13
+      Name: "<green>地獄邊界大小</green>"
+      Lore:
+        - "<gray>目前大小: </gray><green>{number}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Border_Type:
+      Type: BEDROCK
+      Slot: 14
+      Name: "<yellow>邊界性質</yellow>"
+      Lore:
+        - "<gray>目前模式: </gray><green>{type}</green>"
+        - " "
+        - "<yellow>左鍵點擊 </yellow><white>></white> <green>收縮模式</green>"
+        - "<gray>就像是UHC Blox一樣，時間到後，邊界會慢慢向內收縮。</gray>"
+        - " "
+        - "<aqua>右鍵點擊 </aqua><white>></white> <aqua>TP模式</aqua>"
+        - "<gray>時間一到，立即將邊界設定為指定大小，</gray>"
+        - "<gray>並將邊界外的玩家隨機傳送至邊界內的一個位置。</gray>"
+    Final_Size_Of_Shrink_Mode_Border:
+      Type: OBSIDIAN
+      Slot: 23
+      Name: "<yellow>最終邊界大小</yellow>"
+      Lore:
+        - "<gray>目前大小: </gray><green>{number}</green>"
+        - " "
+        - "<gray>邊界要收縮到多小才停止?</gray>"
+        - "<red>(只對漸縮模式有效)</red>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Border_Shrink_Speed:
+      Slot: 21
+      Type: LADDER
+      Name: "<yellow>邊界收縮速度</yellow><gray>(用於邊界收縮模式)</gray>"
+      Lore:
+        - "<gray>目前速度: </gray><green>{number} 個方塊</green>"
+        - "<gray>收縮耗時: </gray><green>{fancy-time}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Shrink_Calculator:
+      Slot: 22
+      Type: COMPARATOR
+      Name: "<gold>收縮耗時計算器</gold>"
+      Lore:
+        - "<gray>若不是很確定收縮速度要多快才合適</gray>"
+        - "<gray>可使用此功能來由系統幫你計算。</gray>"
+        - "<gray>只需輸入</gray><green>你預期的收縮耗費時間</green>"
+        - "<gray>系統便會將你輸入的數值，配合目前設定的邊界大小</gray>"
+        - "<green>自動計算出收縮速度。</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+Times:
+  Title: "<dark_green><bold>時間點</bold></dark_green>"
+  Rows: 3
+  Buttons:
+    Damage:
+      Slot: 11
+      Type: CACTUS
+      Name: "<red>傷害開啟時間</red>"
+      Lore:
+        - "<gray>目前時間為: </gray><green>{time}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Final_Heal:
+      Slot: 12
+      Type: GOLDEN_APPLE
+      Name: "<light_purple>回血時間</light_purple>"
+      Lore:
+        - "<gray>目前時間為: </gray><green>{time}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Pvp:
+      Slot: 13
+      Type: IRON_SWORD
+      Name: "<gold>PvP開啟時間</gold>"
+      Lore:
+        - "<gray>目前時間為: </gray><green>{time}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Border_Shrink:
+      Slot: 14
+      Type: BEDROCK
+      Name: "<red>第一次邊界收縮時間</red>"
+      Lore:
+        - "<gray>目前時間為: </gray><green>{time}</green>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+    Disable_Nether:
+      Slot: 15
+      Type: NETHERRACK
+      Name: "<red>地獄關閉時間</red>"
+      Lore:
+        - "<gray>地獄會於</gray><green>{time}</green><gray>分鐘時關閉，</gray>"
+        - "<gray>並將玩家隨機傳送至主世界。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+Scenarios:
+  Title: "<dark_green><bold>模式列表</bold></dark_green>"
+  Rows: 6
+  Buttons:
+    Clear_Scenarios:
+      Type: BARRIER
+      Name: "<red>清除模式</red>"
+      Lore:
+        - "<gray>清除所有已開啟的模式。</gray>"
+Enabled_Scenarios:
+  Title: "<dark_green><bold>本場模式列表</bold></dark_green>"
+  Rows: 5
+Saves:
+  Title: "<dark_green><bold>模版</bold></dark_green>"
+  Rows: 2
+  Buttons:
+    Save_As:
+      Type: WRITABLE_BOOK
+      Name: "<green>另存新檔</green>"
+      Lore:
+        - "<gray>儲存現在的設定為新模板。</gray>"
+        - ""
+        - "<yellow>點擊來儲存</yellow>"
+    Saved:
+      Type: BOOK
+      Name: "<reset><white>{saved_game_title}</white>"
+      Lore:
+        - "<white>預覽:</white>"
+        - "<white><strikethrough>------------------------</strikethrough></white>"
+        - "<green>模式: </green><aqua>{team-size} 人一隊</aqua>"
+        - " "
+        - "<green>同隊傷害: </green><gray>{friendly-fire}</gray>"
+        - "<green>無敵時間: </green><gray>{invisible-time}</gray>"
+        - "<green>最終回血: </green><gray>{finalheal-time}</gray>"
+        - "<green>PvP開啟時間: </green><gray>{pvp-time}</gray>"
+        - "<green>邊界第一次收縮: </green><gray>{firstborder-time}</gray>"
+        - " "
+        - "<yellow>邊界大小: </yellow><gray>{border-size}</gray>"
+        - "<yellow>蘋果掉落機率: </yellow><gray>{apple-rate}</gray>"
+        - "<yellow>地獄: </yellow><gray>{nether-on}</gray>"
+        - "<yellow>初始經驗: </yellow><gray>{start-level}</gray>"
+        - " "
+        - "<white><strikethrough>------------------------</strikethrough></white>"
+        - " "
+        - "<green>左鍵點擊</green><gray>></gray><green>載入此模版</green>"
+        - "<red>右鍵點擊</red><gray>></gray><red>刪除此模版</red>"
+Scoreboard:
+  Title: "<dark_green><bold>記分板設定</bold></dark_green>"
+  Rows: 3
+  Buttons:
+    Update_Ticks:
+      Slot: 12
+      Type: REPEATER
+      Name: "<light_purple>記分板更新延遲</light_purple>"
+      Lore:
+        - "<gray>目前延遲為: </gray><green>{count}Tick一次</green>"
+        - " "
+        - "<gray>設定每多少Tick要更新一次?</gray>"
+        - " "
+        - "<yellow>左鍵點擊 > 減少1Tick</yellow>"
+        - "<yellow>右鍵點擊 > 增加1Tick</yellow>"
+    Heart_Color:
+      Slot: 14
+      Type: RED_MUSHROOM
+      Name: "<green>血量顏色</green>"
+      Lore:
+        - "<gray>目前顏色: </gray><{color}>❤</{color}>"
+        - ""
+        - "<gray>更改玩家頭頂血量顯示的愛心顏色。</gray>"
+        - " "
+        - "<yellow>點擊來設定</yellow>"
+Broadcast:
+  Title: "<dark_green><bold>公告功能</bold></dark_green>"
+  Rows: 3
+  Buttons:
+    Discord:
+      Slot: 13
+      Type: LAPIS_BLOCK
+      Name: "<aqua>於Discord發送公告</aqua>"
+      Lore:
+        - "<gray>點擊來將公告發送至Discord伺服器。</gray>"
+Team_Selector:
+  Title: "<dark_green><bold>隊伍選擇器</bold></dark_green>"
+  Rows: 6
+  Buttons:
+    Available:
+      Type: LIME_WOOL
+      Name: "<green>尚未滿人</green>"
+      Lore:
+        - "<gray>目前人數: </gray><green>{slots}/{max}</green>"
+        - " "
+        - "<gray>隊伍名稱: </gray><reset><white>{name}</white>"
+        - "<gray>顏色: </gray><{color}>█</{color}>"
+        - "<gray>標誌: </gray><reset><white>{character}</white>"
+        - " "
+        - "<gray>玩家列表:</gray>"
+        - "{players}"
+        - " "
+        - "<yellow>點擊加入隊伍</yellow>"
+    Full:
+      Type: RED_WOOL
+      Name: "<dark_red><bold>此隊伍已滿</bold></dark_red>"
+      Lore:
+        - "<gray>目前人數: </gray><green>{slots}/{max}</green>"
+        - " "
+        - "<gray>隊伍名稱: </gray><reset><white>{name}</white>"
+        - "<gray>顏色: </gray><{color}>█</{color}>"
+        - "<gray>標誌: </gray><reset><white>{character}</white>"
+        - " "
+        - "<gray>玩家列表:</gray>"
+        - "{players}"
+    Create_Your_Own:
+      Type: NAME_TAG
+      Name: "<yellow><bold>創建自己的隊伍</bold></yellow>"
+      Lore:
+        - "<gray>點擊創建隊伍。</gray>"
+Team_Settings:
+  Title: "<dark_green><bold>隊伍設定</bold></dark_green>"
+  Rows: 5
+  Buttons:
+    Name:
+      Slot: 11
+      Type: NAME_TAG
+      Name: "<green>隊伍名稱</green>"
+      Lore:
+        - "<gray>目前名字為: </gray><green>{name}</green>"
+        - " "
+        - "<yellow>點擊來設定名稱</yellow>"
+    Color:
+      Slot: 13
+      Type: RED_DYE
+      Name: "<aqua>選擇隊伍顏色</aqua>"
+      Lore:
+        - "<gray>目前顏色: </gray><{color}>█</{color}>"
+        - " "
+        - "<yellow>點擊來設定顏色</yellow>"
+    Character:
+      Slot: 15
+      Type: CLOCK
+      Name: "<gold>隊伍徽章</gold><gray>(會顯示在Tab)</gray>"
+      Lore:
+        - "<gray>目前徽章為: </gray><green>{character}</green>"
+        - " "
+        - "<yellow>點擊來設定徽章</yellow>"
+    Open_Join:
+      Slot: 30
+      Type: PLAYER_HEAD
+      Name: "<gold>開啟自由加入功能</gold>"
+      Lore:
+        - "<gray>開啟此功能後，其他玩家便可</gray>"
+        - "<gray>透過隊伍選擇器加入你的隊伍。</gray>"
+        - "<gray>(此功能只在分隊方式為</gray><dark_purple>自由選擇</dark_purple><gray>時才可使用)</gray>"
+        - " "
+        - "<gray>目前狀態: </gray>{status}"
+        - " "
+        - "<yellow>點擊來切換狀態</yellow>"
+
+    Help:
+      Slot: 32
+      Type: MAP
+      Name: "<aqua>相關協助</aqua>"
+      Lore:
+        - "<gray>若對於隊伍相關功能不太了解，</gray>"
+        - "<gray>可按下此按鈕獲得相關資訊。</gray>"
+Players_Overworld:
+  Title: "<dark_green><bold>玩家列表</bold></dark_green>"
+  Rows: 6
+Players_Nether:
+  Title: "<dark_green><bold>地獄玩家列表</bold></dark_green>"
+  Rows: 6
+Disable_Item_List:
+  Title: "<dark_green><bold>禁止製作與食用的物品</bold></dark_green>"
+  Rows: 6
+Staff_Options:
+  Title: "<dark_green><bold>管理員設定</bold></dark_green>"
+  Rows: 4
+  Buttons:
+    Gold_Alert:
+      Slot: 11
+      Type: GOLD_INGOT
+      Name: "<gray>挖掘黃金提示</gray>"
+      Lore:
+        - "<gray>目前狀態: </gray>{status}"
+        - " "
+        - "<yellow>點擊來切換狀態</yellow>"
+    Diamond_Alert:
+      Slot: 12
+      Type: DIAMOND
+      Name: "<gray>挖掘鑽石提示</gray>"
+      Lore:
+        - "<gray>目前狀態: </gray>{status}"
+        - " "
+        - "<yellow>點擊來切換狀態</yellow>"
+    Toggle_Spec_Show:
+      Slot: 14
+      Type: PAPER
+      Name: "<gray>顯示觀察者</gray>"
+      Lore:
+        - "<gray>目前狀態: </gray>{status}"
+        - " "
+        - "<yellow>點擊來切換狀態</yellow>"
+    Toggle_Staff_Show:
+      Slot: 15
+      Type: MAP
+      Name: "<gray>顯示管理員</gray>"
+      Lore:
+        - "<gray>目前狀態: </gray>{status}"
+        - " "
+        - "<yellow>點擊來切換狀態</yellow>"
+    Moving_Speed:
+      Slot: 20
+      Type: LEATHER_BOOTS
+      Name: "<gray>移動及飛行速度</gray>"
+      Lore:
+        - "<gray>增加或減少你的移動及飛行速度</gray>"
+        - " "
+        - "<gray>目前移動速度: </gray><aqua>{count}</aqua>"
+        - " "
+        - "<red>左鍵點擊</red><white>></white><red>減少</red><yellow>1</yellow><red>個等級</red>"
+        - "<green>右鍵點擊</green><white>></white><green>增加</green><yellow>1</yellow><green>個等級</green>"
+Center_Cleaner:
+  Title: "<dark_green><bold>是否使用中心搜尋系統?</bold></dark_green>"
+  Rows: 3
+  Buttons:
+    Agree:
+      Slot: 12
+      Type: LIME_WOOL
+      Name: "<green>是的，請啟用</green>"
+      Lore:
+        - "<gray>建立預覽世界後，會在同一張世界中搜尋候選中心。</gray>"
+        - "<gray>系統會將最佳結果作為本場比賽中心並傳送你預覽。</gray>"
+        - "<red>此選項會增加世界生成時間，但可以避免大多數不適合戰鬥的地形</red>"
+    Disagree:
+      Slot: 14
+      Type: RED_WOOL
+      Name: "<red>我應該不需要</red>"
+      Lore:
+        - "<gray>直接建立預覽世界，不執行候選中心評分。</gray>"
+        - "<gray>系統仍會傳送你到預覽中心，方便人工確認地形。</gray>"
+        - "<red>此選項速度較快，但中心品質由原始地形決定。</red>"
+See_Inventory:
+  Title: "<dark_green><bold>{player}</bold></dark_green><yellow>的背包內容</yellow>"
+  Rows: 6
+  Buttons:
+    Health:
+      Slot: 51
+      Type: GOLDEN_APPLE
+      Name: "<yellow>血量</yellow>"
+      Lore:
+        - "<gray>目前還剩下:</gray><light_purple><bold>{health}</bold></light_purple><gray>滴血</gray>"
+    Hunger:
+      Slot: 52
+      Type: COOKED_BEEF
+      Name: "<yellow>飽食度</yellow>"
+      Lore:
+        - "<gray>目前還有:</gray><gold><bold>{hunger}</bold></gold><gray>格飽食度</gray>"
+    Level:
+      Slot: 53
+      Type: EXPERIENCE_BOTTLE
+      Name: "<yellow>等級</yellow>"
+      Lore:
+        - "<gray>目前擁有:</gray><green><bold>{level}</bold></green><gray>等</gray>"
+Color_Picker:
+  Title: "<dark_green><bold>顏色選擇器</bold></dark_green>"
+  Rows: 3

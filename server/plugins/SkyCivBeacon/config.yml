@@ -1,0 +1,16 @@
+# Beacon centers are 20 blocks toward map origin from each magic OneBlock (±128).
+# red magic (128,64,128) → beacon (108,64,128); etc.
+
+pyramid-material: NETHERITE_BLOCK
+offset-y: 0
+world: world
+
+islands:
+  red:
+    center: {x: 108, y: 64, z: 128}
+  blue:
+    center: {x: -108, y: 64, z: 128}
+  green:
+    center: {x: -108, y: 64, z: -128}
+  yellow:
+    center: {x: 108, y: 64, z: -128}

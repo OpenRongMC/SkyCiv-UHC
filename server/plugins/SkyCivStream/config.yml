@@ -1,0 +1,17 @@
+# SkyCivStream — 直播旁观号
+# 已安装：plugins/SkyCivStream-0.1.0.jar
+
+auto-observers:
+  - cam
+
+# 自动轮换旁观每个在线玩家（不含旁观号自己）
+auto-cycle-players: true
+cycle-seconds: 12
+
+sidebar-qq: "1084295885"
+sidebar-address: "frp-web.com:24592"
+
+world: world
+# 看板刷新间隔（tick）；内容不变不会重画，避免闪烁
+update-ticks: 40
+perch-y: 120

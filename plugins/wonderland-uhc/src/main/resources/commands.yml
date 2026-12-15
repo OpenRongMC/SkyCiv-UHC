@@ -1,0 +1,155 @@
+# 文字格式說明:
+# - 指令回覆文字使用 MiniMessage，例如 <red>文字</red>、<green><bold>成功</bold></green>。
+# - 舊版 Bukkit 色碼不會被當作顏色解析，請改用 MiniMessage。
+# - {label}、{player} 這類大括號內容是 WonderlandUHC placeholder，請保留需要的名稱。
+
+No_Console: "<red>不好意思，只有玩家才能執行此指令。</red>"
+Invalid_Argument: "<red>無法辨識的指令參數，請輸入</red> <gold>/{label} ?</gold> <red>來獲得指令參數列表。</red>"
+Label_Usage: "<red>使用方式:</red>"
+Reload_Success: "<green>{plugin_name} {plugin_version}</green> <white>已重新載入。</white>"
+Reload_Fail: "<red>插件在載入過程中發生了錯誤，請查看後台獲取詳細資訊，錯誤類型為: {error}。</red>"
+Cant_Execute_Self: "<red>你無法對自己執行此操作。</red>"
+
+Uhc:
+  Choose:
+    Kick_Init_Msg:
+      - " "
+      - "<gray>[<green>Wonderland</green><white>UHC</white>]</gray>"
+      - "<gray>世界已開始生成，</gray>"
+      - "<gray>請稍待世界載入完畢後再加入伺服器。</gray>"
+      - " "
+  SetHost:
+    Host_Changed: "<gray>主持人已被設定為 {name}</gray>"
+  Regen:
+    Creating_World:
+      - " "
+      - "<green>預覽世界已經開始載入，當載入完畢後便會將你傳送至該世界。</green>"
+      - " "
+      - "<gray>如果預覽中心與周圍地形適合比賽，可使用</gray><green>/uhc choose</green><gray>確認並開始正式載入。</gray>"
+      - "<gray>如果地形不適合，請使用</gray><gold>/uhc regen</gold><gray>重新建立預覽世界。</gray>"
+      - " "
+  SpecToggle:
+    Only_For_Default_Spectate_Mode: "<gray>[<dark_aqua>觀戰系統</dark_aqua>]</gray> <red>此功能無法在此觀戰模式下使用。</red>"
+    Gamemode_Toggled: "<gray>[<dark_aqua>觀戰系統</dark_aqua>] 已切換觀戰模式，請使用</gray><yellow>/{cmd}</yellow><gray>可再切換成另一種。</gray>"
+
+Whitelist:
+  Added: "<gray>[<aqua>白名單</aqua>]</gray> <white>{op}</white><gray>已將</gray><green>{player}</green><gray>添加到白名單中。</gray>"
+  Already_Added: "<gray>[<aqua>白名單</aqua>]</gray> <white>{player}</white><red>已經在白單中。</red>"
+  Name_Required: "<gray>[<aqua>白名單</aqua>]</gray> <red>請輸入要增加或移除的玩家名稱。</red>"
+  Removed: "<gray>[<aqua>白名單</aqua>]</gray> <white>{op}</white><gray>將</gray><red>{player}</red><gray>從名單中移除。</gray>"
+  Already_Removed: "<gray>[<aqua>白名單</aqua>]</gray> <white>{player}</white><red>不在白名單中。</red>"
+  Cleared: "<gray>[<aqua>白名單</aqua>]</gray> <white>{player}</white><red>清除了白名單。</red>"
+  List:
+    - "<gray><strikethrough>――――――――――――</strikethrough> <aqua><bold>白名單列表</bold></aqua> <strikethrough>――――――――――――</strikethrough></gray>"
+    - "<gray>- </gray><aqua>{players}</aqua>"
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+
+GiveAll:
+  Invalid_Item: "<red>系統找不到名為 {item} 的物品，請重新輸入。</red>"
+  Invalid_Amount: "<red>物品數量無效，請重新輸入。</red>"
+  Given: "<green>管理員已給予所有玩家</green><white>{amount}</white><green>個</green><white>{material}。</white>"
+
+Border:
+  Only_Number_Between: "<red>請輸入介於</red><white>{min}至{max}</white><red>之間的數字。</red>"
+  Only_In_Timer_Mode: "<red>抱歉，只有當邊界為</red><white><bold>瞬縮系統</bold></white><red>時，才能使用此功能。</red>"
+
+Respawn:
+  Is_Playing: "<red>此玩家目前正在遊玩中，因此不需要復活。</red>"
+  Broadcast: "<white>{mod}</white><green>使用了神之掌復活了</green><white>{player}。</white>"
+  Respawned:
+    - "<white><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></white>"
+    - "<green><bold>生命延續，薪火相傳</bold></green>"
+    - " "
+    - "<aqua>你獲得了能夠繼續遊玩的機會</aqua>"
+    - "<aqua>祝福你越戰越強，戰到最後。</aqua>"
+    - "<white><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></white>"
+
+SetSpawn:
+  Spawn_Saved: "<green>成功儲存大廳重生點。</green>"
+
+SendCoords:
+  Format: "<green>[<aqua>玩家座標</aqua>] ></green> <aqua>{player} <bold>></bold></aqua> <green>X:</green> <white>{x}</white> <green>Y:</green> <white>{y}</white> <green>Z:</green> <white>{z}</white>"
+
+Team:
+  Already_Has_One: "<red>你已經在一個隊伍中，麻煩先離開當前隊伍後再嘗試使用此功能。</red>"
+  Player_Not_In_Team: "<red>此玩家並不在你的隊伍當中，因此無法使用此功能。</red>"
+  Not_Owner: "<red>此功能只有隊長才能使用。</red>"
+  Player_Has_No_Team: "<red>此玩家不屬於任何隊伍，因此這個操作無法成功執行。</red>"
+  You_Dont_Have_Team: "<red>你並不附屬於任何隊伍中，因此無法使用此功能。</red>"
+  Create:
+    Created:
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+      - "<green>已成功創建隊伍！</green>"
+      - "<white>輸入</white><green>/{cmd}</green><white>即可獲得所有相關指令的說明及使用方式。</white>"
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+  Invite:
+    Already_In_Your_Team: "<red>此玩家已在你的隊伍當中。</red>"
+    Invited:
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+      - "<green>{player}</green><white>已向</white><green>{target}</green><white>發送邀請，目前正等待該玩家回覆。</white>"
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+    Invitation_Messages:
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+      - "<green>{player} </green><white>邀請你加入他的隊伍</white>"
+      - "<white>若同意請</white><gold><bold>[</bold></gold>{click-join}<gold><bold>]</bold></gold>"
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+    Click_Here: "<gold><bold>點擊這裡來接受</bold></gold>"
+  Join:
+    No_Invitation: "<red>你並未收到此隊伍的邀請，因此無法加入。</red>"
+  Public:
+    Opened: "<gray>[<green>隊伍</green>]</gray> <green>你的隊伍已公開，其他玩家可以直接加入。</green>"
+    Closed: "<gray>[<green>隊伍</green>]</gray> <red>你的隊伍已關閉公開加入。</red>"
+  Kick:
+    Kicked:
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+      - "<red>{player} </red><white>已被踢出隊伍。</white>"
+      - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+  Chat:
+    Cant_Use: "<gray>[<green><bold>隊伍聊天</bold></green>]</gray> <red>你目前暫時無法使用隊伍聊天功能。</red>"
+    Joined: "<gray>[<green><bold>隊伍聊天</bold></green>] 你</gray><green>加入</green><gray>了隊伍聊天頻道，使用</gray><green>/{cmd}</green><gray>即可離開。</gray>"
+    Quitted: "<gray>[<green><bold>隊伍聊天</bold></green>] 你</gray><red>離開</red><gray>了隊伍聊天頻道，使用</gray><red>/{cmd}</red><gray>即可重新加入。</gray>"
+
+Config:
+  Messages:
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+    - "<white>主持人: </white><gray>{host}</gray>"
+    - "<white>模式: </white><gray>{team-size} 人一隊</gray>"
+    - " "
+    - "<green>同隊傷害: </green><gray>{friendly-fire}</gray>"
+    - "<green>無敵時間: </green><gray>{invisible-time}</gray>"
+    - "<green>最終回血: </green><gray>{finalheal-time}</gray>"
+    - "<green>PvP開啟時間: </green><gray>{pvp-time}</gray>"
+    - "<green>邊界第一次收縮: </green><gray>{firstborder-time}</gray>"
+    - "<green>地獄關閉時間: </green><gray>{disable-nether-time}</gray>"
+    - " "
+    - "<yellow>邊界大小: </yellow><gray>{border-size}</gray>"
+    - "<yellow>蘋果掉落機率: </yellow><gray>{apple-rate}</gray>"
+    - "<yellow>地獄: </yellow><gray>{nether-on}</gray>"
+    - "<yellow>初始經驗: </yellow><gray>{start-level}</gray>"
+    - " "
+    - "<gray>想瞭解特殊模式請使用</gray><green>/scenarios</green>"
+    - "<gray>想瞭解禁止使用的物品請使用</gray><green>/disableitems</green>"
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+
+#你可以依照你的需求自己增加行數
+#例如我想要排行榜排出前十名，那麼我就用10行
+TopKills:
+  Messages:
+    - "<gray><strikethrough>―――――――――――</strikethrough> <dark_red><bold>擊殺數排行榜</bold></dark_red> <strikethrough>―――――――――――</strikethrough></gray>"
+    - "  <red>第</red><aqua>{number}</aqua><red>名 -  {player}</red><white>:</white> <red>{kills}殺</red>"
+    - "  <gold>第</gold><aqua>{number}</aqua><gold>名 -  {player}</gold><white>:</white> <gold>{kills}殺</gold>"
+    - "  <yellow>第</yellow><aqua>{number}</aqua><yellow>名 -  {player}</yellow><white>:</white> <yellow>{kills}殺</yellow>"
+    - "  <white>第</white><aqua>{number}</aqua><white>名 -  {player}: {kills}殺</white>"
+    - "  <white>第</white><aqua>{number}</aqua><white>名 -  {player}: {kills}殺</white>"
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+
+TeamList:
+  Messages:
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"
+    - "<green><bold>隊伍: </bold></green>{color}[{character}] {teamname}"
+    - " "
+    - "<green><bold>存活玩家:</bold></green>"
+    - "    <gold><bold>-</bold></gold><green>{playeralive}</green> <red>{heal}</red><dark_red><bold>❤</bold></dark_red>"
+    - "<red><bold>死亡玩家:</bold></red>"
+    - "    <gold><bold>- </bold></gold><red>{playerdeath}</red>"
+    - "<gray><strikethrough>――――――――――――――――――――――――――――――――――――――――――――</strikethrough></gray>"

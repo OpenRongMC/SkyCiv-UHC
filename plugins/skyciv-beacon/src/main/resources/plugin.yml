@@ -1,0 +1,16 @@
+name: SkyCivBeacon
+version: ${version}
+main: top.rongmc.skybeacon.SkyCivBeaconPlugin
+api-version: '1.21'
+author: rongmc11
+description: Team netherite beacons (BedWars-style) with bottom-up break rules
+softdepend: [SkyCivSchedule, SkyCivSpawner]
+commands:
+  skybeacon:
+    description: SkyCiv beacon admin
+    usage: /skybeacon <status|spawn|team|reload>
+    permission: skybeacon.admin
+permissions:
+  skybeacon.admin:
+    description: Manage SkyCiv beacons
+    default: op

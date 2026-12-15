@@ -1,0 +1,92 @@
+# Map: 512×512 — outer edge is vanilla WorldBorder diameter 512.
+# Cross team barriers on x=0 / z=0 until D4.
+
+timezone: Asia/Shanghai
+world: world
+nether-world: world_nether
+# Match /worldborder set <diameter>
+border-is-diameter: true
+
+phases:
+  - id: day1_basic
+    name: "D1 基础定居"
+    day: 0
+    time: "20:00"
+    pvp: false
+    difficulty: NORMAL
+    nether: false
+    nether-pvp: false
+    natural-regen: true
+    barriers: true
+    loot-tier: basic
+    border-radius: 512
+    border-seconds: 0
+    broadcast: "【D1】基础物资。难度普通。十字屏障开启。打开选队界面加入队伍。"
+
+  - id: day2_deep
+    name: "D2 深层与下界"
+    day: 1
+    time: "12:00"
+    pvp: false
+    difficulty: HARD
+    nether: true
+    nether-pvp: true
+    natural-regen: true
+    barriers: true
+    loot-tier: deep
+    border-radius: 512
+    border-seconds: 0
+    broadcast: "【D2】困难模式。下界开放。全队合计挖满200次后，原点生成试炼密室并开启中央±64共享PvP区。5%概率刷村民。"
+
+  - id: day3_climb
+    name: "D3 抬高与要塞"
+    day: 2
+    time: "12:00"
+    pvp: false
+    difficulty: HARD
+    nether: true
+    nether-pvp: true
+    natural-regen: true
+    barriers: true
+    loot-tier: deep
+    elevate-after-spawns: 100
+    elevate-y-offset: 40
+    elevate-per-island: true
+    border-radius: 512
+    border-seconds: 0
+    broadcast: "【D3】挖满100抬高40；再挖100生成原版要塞传送门+图书馆。屏障仍在。"
+
+  - id: day4_war
+    name: "D4 信标战"
+    day: 3
+    time: "12:00"
+    pvp: true
+    difficulty: HARD
+    nether: true
+    nether-pvp: true
+    natural-regen: true
+    barriers: false
+    loot-tier: war
+    elevate-after-spawns: 100
+    elevate-y-offset: 40
+    elevate-per-island: true
+    border-radius: 512
+    border-seconds: 0
+    broadcast: "【D4】十字屏障解除！主世界 PvP。争夺各队信标（每层拆一块即可）。"
+
+  - id: day5_endgame
+    name: "D5 终局缩圈"
+    day: 3
+    time: "23:59"
+    clock-triggered: false
+    pvp: true
+    difficulty: HARD
+    nether: true
+    nether-pvp: true
+    natural-regen: true
+    barriers: false
+    hardcore-all: true
+    loot-tier: war
+    border-radius: 64
+    border-seconds: 3600
+    broadcast: "【D5 终局】四信标全灭。缩圈开始！"

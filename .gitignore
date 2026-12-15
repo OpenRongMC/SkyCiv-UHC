@@ -1,0 +1,55 @@
+# IDE / OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+
+# Build
+**/build/
+**/.gradle/
+**/out/
+*.class
+*.jar
+!plugins/wonderland-uhc/libs/*.jar
+
+# Runtime server data (if you keep a local server/ tree)
+server/world*/
+server/logs/
+server/cache/
+server/libraries/
+server/versions/
+server/paper.jar
+server/plugins/*.jar
+server/plugins/LuckPerms/
+server/plugins/Chunky/
+server/plugins/WonderlandUHC/
+server/plugins/SkyCivSchedule/
+server/plugins/SkyCiv*/beacon-state.yml
+server/plugins/SkyCiv*/island-state.yml
+server/plugins/.paper-remapped/
+server/plugins/spark/tmp/
+server/plugins/bStats/
+server/.console_history
+server/*.pid
+server/usercache.json
+server/version_history.json
+server/ops.json
+server/whitelist.json
+server/banned-ips.json
+server/banned-players.json
+server/server.properties
+
+# SkyCiv runtime state
+**/state.yml
+
+# Gradle wrapper jar may be re-downloaded
+plugins/skyciv-schedule/gradle/wrapper/gradle-wrapper.jar
+
+# Nested upstream build outputs
+plugins/aoneblock/target/
+plugins/bentobox/target/
+plugins/bentobox-border/target/
+plugins/void-world-generator/build/
+plugins/wonderland-uhc/build/
+refs/screaming-bedwars/**/target/
+refs/screaming-bedwars/**/build/

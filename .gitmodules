@@ -1,0 +1,15 @@
+[submodule "plugins/aoneblock"]
+	path = plugins/aoneblock
+	url = https://github.com/BentoBoxWorld/AOneBlock.git
+[submodule "plugins/bentobox"]
+	path = plugins/bentobox
+	url = https://github.com/BentoBoxWorld/BentoBox.git
+[submodule "plugins/bentobox-border"]
+	path = plugins/bentobox-border
+	url = https://github.com/BentoBoxWorld/Border.git
+[submodule "plugins/void-world-generator"]
+	path = plugins/void-world-generator
+	url = https://github.com/HydrolienF/VoidWorldGenerator.git
+[submodule "refs/screaming-bedwars"]
+	path = refs/screaming-bedwars
+	url = https://github.com/ScreamingSandals/BedWars.git

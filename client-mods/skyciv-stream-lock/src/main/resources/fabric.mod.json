@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "skycivstreamlock",
+  "version": "${version}",
+  "name": "SkyCivStreamLock",
+  "description": "Hard-lock native spectator camera for SkyCiv livestream account",
+  "authors": ["rong"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["top.rongmc.skystream.client.SkyCivStreamLockClient"]
+  },
+  "mixins": ["skycivstreamlock.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

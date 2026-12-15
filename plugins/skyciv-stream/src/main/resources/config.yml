@@ -1,0 +1,14 @@
+# SkyCivStream — 直播旁观号
+
+auto-observers:
+  - cam
+
+auto-cycle-players: true
+cycle-seconds: 12
+
+sidebar-qq: "1084295885"
+sidebar-address: "frp-web.com:24592"
+
+world: world
+update-ticks: 40
+perch-y: 120

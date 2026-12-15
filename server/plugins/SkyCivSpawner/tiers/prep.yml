@@ -1,0 +1,37 @@
+# D4 — keep spawning resources; after 100 D4 spawns on an island,
+# place ONE end-stronghold portal room at random-block Y+40 (code-handled, not raffle).
+id: prep
+name: "D4 传送门房间日"
+
+blocks:
+  DEEPSLATE: 150
+  STONE: 120
+  IRON_ORE: 80
+  GOLD_ORE: 50
+  DIAMOND_ORE: 20
+  OBSIDIAN: 25
+  END_STONE: 40
+  LAVA: 20
+  COBBLESTONE: 100
+
+mobs:
+  ENDERMAN: 30
+  SILVERFISH: 20
+  SKELETON: 40
+
+chest-weight: 40
+
+chests:
+  prep_eye:
+    slots: 27
+    items:
+      - {material: ENDER_EYE, min: 1, max: 3}
+      - {material: ENDER_PEARL, min: 2, max: 6}
+      - {material: BLAZE_POWDER, min: 2, max: 6}
+      - {material: GOLDEN_APPLE, min: 1, max: 2}
+  prep_gear:
+    slots: 27
+    items:
+      - {material: DIAMOND, min: 1, max: 3}
+      - {material: OBSIDIAN, min: 4, max: 8}
+      - {material: EXPERIENCE_BOTTLE, min: 4, max: 12}

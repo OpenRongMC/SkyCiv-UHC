@@ -1,0 +1,80 @@
+package org.mcwonderland.uhc;
+
+import org.bukkit.entity.Player;
+import org.mcwonderland.uhc.settings.Messages;
+import org.mcwonderland.uhc.util.Chat;
+
+public enum UHCPermission {
+    BYPASS_JOIN_CONFIGURING,
+    BYPASS_JOIN_FULL,
+    BYPASS_JOIN_STARTED,
+    BYPASS_JOIN_WHITELIST,
+    ITEM_SETTINGS,
+    SEE_SPECTATOR_CHAT("seespectatorchat"),
+    TEAM_SETTINGS_CHARACTER,
+    TEAM_SETTINGS_COLOR,
+    TEAM_SETTINGS_NAME,
+    COMMAND_BORDER,
+    COMMAND_CONFIG,
+    COMMAND_DISABLEITEMS,
+    COMMAND_GIVEALL,
+    COMMAND_PRACTICE,
+    COMMAND_RECONNECT,
+    COMMAND_RESPAWN,
+    COMMAND_SCENARIOS,
+    COMMAND_SENDCOORDS,
+    COMMAND_SET_SPAWN("command.setspawn"),
+    COMMAND_SPECTOGGLE,
+    COMMAND_STAFF,
+    COMMAND_TEAM_CHAT,
+    COMMAND_TEAM_CREATE,
+    COMMAND_TEAM_DISBAND,
+    COMMAND_TEAM_INVITE,
+    COMMAND_TEAM_JOIN,
+    COMMAND_TEAM_KICK,
+    COMMAND_TEAM_LEAVE,
+    COMMAND_TEAM_LIST,
+    COMMAND_TEAM_PROMOTE,
+    COMMAND_TEAM_PUBLIC,
+    COMMAND_TEAM_SETTINGS,
+    COMMAND_TOPKILLS,
+    COMMAND_UHC_CHOOSE,
+    COMMAND_UHC_EDIT,
+    COMMAND_UHC_REGEN,
+    COMMAND_UHC_RELOAD,
+    COMMAND_UHC_RESETTEAM,
+    COMMAND_UHC_SETHOST,
+    COMMAND_UHC_SPLITTEAM,
+    COMMAND_UHC_START,
+    COMMAND_UHC_STOP,
+    COMMAND_UHC_SWITCHTEAM,
+    COMMAND_UHC_TP,
+    COMMAND_UHC_TUTORIAL,
+    COMMAND_WHITELIST;
+
+    private final String permission;
+
+    UHCPermission() {
+        this.permission = ("wonderland.uhc." + name().replace("_", ".")).toLowerCase();
+    }
+
+    UHCPermission(String permission) {
+        this.permission = ("wonderland.uhc." + permission).toLowerCase();
+    }
+
+    public boolean hasPerm(Player player) {
+        return player.hasPermission(permission);
+    }
+
+    public boolean checkPerms(Player player) {
+        if (hasPerm(player))
+            return true;
+
+        Chat.send(player, Messages.NO_PERMISSION.replace("{permission}", permission));
+        return false;
+    }
+
+    public String toString() {
+        return permission;
+    }
+}

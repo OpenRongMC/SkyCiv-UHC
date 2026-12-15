@@ -1,0 +1,180 @@
+# D1 basic — TREE consolidates wood/leaves/saplings (weight ≈ old wood-only)
+id: basic
+name: "D1 基础"
+
+blocks:
+  GRASS_BLOCK: 280
+  DIRT: 200
+  COARSE_DIRT: 40
+  ROOTED_DIRT: 30
+  PODZOL: 25
+  MYCELIUM: 15
+  MOSS_BLOCK: 50
+  MOSS_CARPET: 20
+  STONE: 180
+  COBBLESTONE: 100
+  ANDESITE: 40
+  DIORITE: 40
+  GRANITE: 40
+  TUFF: 30
+  CALCITE: 20
+  DRIPSTONE_BLOCK: 15
+  COAL_ORE: 90
+  COPPER_ORE: 80
+  IRON_ORE: 60
+  TREE: 100
+  WATER: 45
+  SAND: 50
+  RED_SAND: 20
+  GRAVEL: 40
+  CLAY: 25
+  MUD: 20
+  SNOW_BLOCK: 15
+  ICE: 10
+  DANDELION: 20
+  POPPY: 20
+  BLUE_ORCHID: 10
+  ALLIUM: 10
+  AZURE_BLUET: 10
+  OXEYE_DAISY: 10
+  CORNFLOWER: 10
+  LILY_OF_THE_VALLEY: 8
+  SUNFLOWER: 8
+  LILAC: 8
+  ROSE_BUSH: 8
+  PEONY: 8
+  SHORT_GRASS: 40
+  FERN: 20
+  DEAD_BUSH: 10
+  SUGAR_CANE: 25
+  BAMBOO: 20
+  CACTUS: 15
+  PUMPKIN: 18
+  CARVED_PUMPKIN: 10
+  JACK_O_LANTERN: 8
+  MELON: 18
+  HAY_BLOCK: 10
+  BEE_NEST: 5
+  HONEYCOMB_BLOCK: 5
+  PINK_PETALS: 12
+  SPORE_BLOSSOM: 6
+  BIG_DRIPLEAF: 8
+  SMALL_DRIPLEAF: 8
+  GLOW_LICHEN: 10
+  AZALEA: 10
+  FLOWERING_AZALEA: 8
+  AZALEA_LEAVES: 10
+  FLOWERING_AZALEA_LEAVES: 8
+  # Coral blocks (fans are chest-only)
+  TUBE_CORAL_BLOCK: 12
+  BRAIN_CORAL_BLOCK: 12
+  BUBBLE_CORAL_BLOCK: 12
+  FIRE_CORAL_BLOCK: 12
+  HORN_CORAL_BLOCK: 12
+  DEAD_TUBE_CORAL_BLOCK: 6
+  DEAD_BRAIN_CORAL_BLOCK: 6
+  SPONGE: 10
+  WET_SPONGE: 8
+  COBWEB: 14
+  SLIME_BLOCK: 18
+  HONEY_BLOCK: 18
+  # Lights
+  LANTERN: 14
+  SOUL_LANTERN: 10
+  SEA_LANTERN: 10
+  SHROOMLIGHT: 10
+  END_ROD: 8
+  REDSTONE_LAMP: 10
+  OCHRE_FROGLIGHT: 6
+  VERDANT_FROGLIGHT: 6
+  PEARLESCENT_FROGLIGHT: 6
+  GLOWSTONE: 12
+  TORCHFLOWER: 8
+  PITCHER_PLANT: 6
+  DRIED_GHAST: 5
+
+# Auto-fill all spawn-egg mobs (dragon excluded); dangerous filtered out on D1 in code
+expand-egg-mobs: true
+egg-mob-weight: 10
+
+mobs:
+  COW: 40
+  PIG: 40
+  SHEEP: 40
+  CHICKEN: 45
+  RABBIT: 25
+  HORSE: 12
+  DONKEY: 8
+  CAMEL: 6
+  SNIFFER: 5
+  BEE: 20
+  FOX: 14
+  WOLF: 12
+  CAT: 12
+  FROG: 14
+  GOAT: 10
+  ZOMBIE: 25
+  SKELETON: 22
+  CREEPER: 18
+  SPIDER: 20
+  SLIME: 15
+  SQUID: 12
+  GLOW_SQUID: 10
+  VILLAGER: 8
+
+chest-weight: 55
+
+chests:
+  starter_food:
+    slots: 27
+    items:
+      - {material: BREAD, min: 2, max: 6}
+      - {material: APPLE, min: 1, max: 3}
+      - {material: COOKED_BEEF, min: 1, max: 2}
+      - {material: SWEET_BERRIES, min: 2, max: 6}
+  starter_tools:
+    slots: 27
+    items:
+      - {material: WOODEN_PICKAXE, min: 1, max: 1}
+      - {material: WOODEN_AXE, min: 1, max: 1}
+      - {material: STONE_PICKAXE, min: 1, max: 1}
+      - {material: IRON_INGOT, min: 1, max: 3}
+      - {material: TORCH, min: 4, max: 12}
+  starter_farm:
+    slots: 27
+    items:
+      - {material: WHEAT_SEEDS, min: 4, max: 8}
+      - {material: POTATO, min: 2, max: 4}
+      - {material: CARROT, min: 2, max: 4}
+      - {material: BEETROOT_SEEDS, min: 2, max: 4}
+      - {material: BONE_MEAL, min: 2, max: 6}
+      - {material: WATER_BUCKET, min: 1, max: 1}
+      - {material: PUMPKIN_SEEDS, min: 2, max: 6}
+      - {material: MELON_SEEDS, min: 2, max: 6}
+      - {material: TORCHFLOWER_SEEDS, min: 1, max: 3}
+      - {material: PITCHER_POD, min: 1, max: 2}
+      - {material: COCOA_BEANS, min: 2, max: 6}
+      - {material: NETHER_WART, min: 1, max: 4}
+  starter_eggs:
+    slots: 27
+    items:
+      - {material: CHICKEN_SPAWN_EGG, min: 1, max: 2}
+      - {material: RABBIT_SPAWN_EGG, min: 1, max: 2}
+      - {material: BEE_SPAWN_EGG, min: 1, max: 2}
+      - {material: FROG_SPAWN_EGG, min: 1, max: 1}
+      - {material: CAT_SPAWN_EGG, min: 1, max: 1}
+      - {material: FOX_SPAWN_EGG, min: 1, max: 1}
+      - {material: PARROT_SPAWN_EGG, min: 1, max: 1}
+      - {material: ALLAY_SPAWN_EGG, min: 1, max: 1}
+  starter_coral:
+    slots: 27
+    items:
+      - {material: TUBE_CORAL_FAN, min: 2, max: 6}
+      - {material: BRAIN_CORAL_FAN, min: 2, max: 6}
+      - {material: BUBBLE_CORAL_FAN, min: 2, max: 6}
+      - {material: FIRE_CORAL_FAN, min: 2, max: 6}
+      - {material: HORN_CORAL_FAN, min: 2, max: 6}
+      - {material: DEAD_TUBE_CORAL_FAN, min: 1, max: 4}
+      - {material: DEAD_BRAIN_CORAL_FAN, min: 1, max: 4}
+      - {material: TUBE_CORAL, min: 1, max: 4}
+      - {material: BRAIN_CORAL, min: 1, max: 4}

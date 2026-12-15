@@ -1,0 +1,16 @@
+name: SkyCivSpawner
+version: ${version}
+main: top.rongmc.skyspawn.SkyCivSpawnerPlugin
+api-version: '1.21'
+author: rongmc11
+description: AOneBlock-style per-team magic block (break to regen) with D3 elevate
+softdepend: [SkyCivSchedule]
+commands:
+  skyspawn:
+    description: SkyCiv OneBlock spawner admin
+    usage: /skyspawn <status|on|off|tier|elevate|force|pad|reset|reload>
+    permission: skyspawn.admin
+permissions:
+  skyspawn.admin:
+    description: Manage SkyCivSpawner
+    default: op

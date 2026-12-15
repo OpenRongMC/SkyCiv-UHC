@@ -1,0 +1,25 @@
+# Four team OneBlocks — quadrants around 0,0 (map ±256 / 512×512).
+# red (+,+), blue (-,+), green (-,-), yellow (+,-)
+# Default island Y = 64
+
+islands:
+  red:
+    world: world
+    center: {x: 128.0, y: 64.0, z: 128.0}
+    radius: 24
+    base-y: 64
+  blue:
+    world: world
+    center: {x: -128.0, y: 64.0, z: 128.0}
+    radius: 24
+    base-y: 64
+  green:
+    world: world
+    center: {x: -128.0, y: 64.0, z: -128.0}
+    radius: 24
+    base-y: 64
+  yellow:
+    world: world
+    center: {x: 128.0, y: 64.0, z: -128.0}
+    radius: 24
+    base-y: 64

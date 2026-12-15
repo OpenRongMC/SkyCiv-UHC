@@ -1,0 +1,32 @@
+# AOneBlock-style: dig the magic block → next weighted block/chest/mob
+
+default-tier: basic
+enabled: true
+
+starter-block: GRASS_BLOCK
+starter-underlay: true
+auto-place-magic-blocks: true
+
+# D3: dig N → elevate; dig another N at elevated Y → portal+library
+elevate-enabled: false
+elevate-after-spawns: 100
+elevate-y-offset: 40
+portal-after-elevated-spawns: 100
+portal-y-offset: 40
+
+# D2: all teams dig this many times together → trial chambers at (0,y,0)
+trial-chamber-collective-digs: 200
+trial-chamber-y: 24
+# D2: chance to roll a villager instead of normal loot
+deep-villager-chance: 0.05
+
+# Mob cadence: one creature every N digs (not every loot roll)
+mob-every-digs-min: 10
+mob-every-digs-max: 20
+# D1 (basic): only friendly mobs until this many digs; then hostiles allowed
+day1-hostile-after-digs: 100
+
+# Fluid stand-ins (WATER→ICE, LAVA→MAGMA) CustomModelData for resource packs
+fluid:
+  water-custom-model-data: 1001
+  lava-custom-model-data: 1002

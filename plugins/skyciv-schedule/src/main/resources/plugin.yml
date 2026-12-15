@@ -1,0 +1,37 @@
+name: SkyCivSchedule
+version: ${version}
+main: top.rongmc.skyciv.SkyCivPlugin
+api-version: '1.21'
+author: rongmc11
+description: SkyCiv schedule, void generator, teams, cross barriers
+load: STARTUP
+softdepend: [SkyCivSpawner, SkyCivBeacon, SkyCivStream]
+commands:
+  skyciv:
+    description: SkyCiv schedule admin
+    usage: /skyciv <status|start|next|force|setday|reload>
+    permission: skyciv.admin
+  skyteam:
+    description: Join/leave SkyCiv teams
+    usage: /skyteam <gui|join|leave|list|set|kick>
+    permission: skyciv.team
+  skytutorial:
+    description: Open SkyCiv tutorial book
+    usage: /skytutorial [give|confirm]
+    permission: skyciv.tutorial
+permissions:
+  skyciv.admin:
+    description: Manage SkyCiv event phases
+    default: op
+  skyciv.team:
+    description: Join SkyCiv teams
+    default: true
+  skyciv.tutorial:
+    description: Open tutorial book
+    default: true
+  skyciv.bypass.barrier:
+    description: Bypass cross team barriers
+    default: false
+  skyciv.stream.bypass:
+    description: Treated as livestream observer (skip tutorial/team select)
+    default: false
